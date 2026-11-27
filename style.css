@@ -1,0 +1,15 @@
+.navbar-brand{
+    width: 60px;
+}
+#main{
+    background-image: url(obmcghcopy.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 115px;
+}
+footer{
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+}
